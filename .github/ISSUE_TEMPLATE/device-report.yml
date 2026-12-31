@@ -1,0 +1,38 @@
+name: Device report
+description: Tell us how it behaved on your device
+title: "Device: "
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Device model
+      description: TV or TV box
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      description: From the About screen
+    validations:
+      required: true
+  - type: textarea
+    id: worked
+    attributes:
+      label: What worked
+      description: Settings, opening the page, screenshot, restore.
+    validations:
+      required: true
+  - type: textarea
+    id: failed
+    attributes:
+      label: What did not work
+      description: Write none if everything worked.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Command output
+      description: Remove addresses and serial numbers.
+      render: text

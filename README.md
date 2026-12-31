@@ -1,10 +1,20 @@
 # tv-kiosk-setup
 
+**Keep an Android TV or TV box on one web page, with the screen on, over adb.**
+
+[![Tests](https://github.com/yunustopalogullari-sudo/tv-kiosk-setup/actions/workflows/test.yml/badge.svg)](https://github.com/yunustopalogullari-sudo/tv-kiosk-setup/actions/workflows/test.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)
+![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)
+
+![Terminal output of setup and restore against a simulated device](docs/demo.svg)
+
+Sample output from a simulated device, not a real one.
+
 > "I plugged a cheap Android TV box into the TV to show our menu. After ten minutes the
 > screensaver starts, or the screen just turns off."
 
-This is a small agent skill (and a single Python script) that fixes that over adb: it keeps
-the screen on and opens your web page.
+This is a small agent skill (and a single Python script) that fixes that: it keeps the screen
+on and opens your web page.
 
 ## Quick start
 
@@ -18,21 +28,8 @@ Enable debugging on the device first (see Requirements), and accept the prompt o
 
 ## Sample output
 
-This is **sample output**: it comes from a test run against a simulated adb, not from a real
-device. The home folder is shortened to `~`.
-
-```text
-$ tv_kiosk.py setup 192.0.2.10 --url "http://menu.example/board?screen=1&lang=en"
-device:      192.0.2.10:5555
-setting:     system/screen_off_timeout = 2147483647
-setting:     secure/screensaver_enabled = 0
-setting:     secure/screensaver_activate_on_sleep = 0
-setting:     global/stay_on_while_plugged_in = 3
-in front:    org.example.browser/.Main
-screenshot:  ~/.tv-kiosk-setup/screenshots/192.0.2.10_5555-20261231-122826.png
-saved file:  ~/.tv-kiosk-setup/192.0.2.10_5555.json
-OK. Look at the screenshot to confirm the page is showing.
-```
+The card at the top is **sample output**: it comes from a test run against a simulated adb, not
+from a real device. The home folder is shortened to `~`.
 
 When nothing on the device can open a web page (exit code 2):
 
@@ -128,6 +125,11 @@ The four settings were used by the author on an Amlogic X96Q2 box (Android 10) a
 ```sh
 python3 -m unittest discover -s tests -v
 ```
+
+## Contributing
+
+Device reports are the most useful contribution. See [CONTRIBUTING.md](CONTRIBUTING.md),
+[CHANGELOG.md](CHANGELOG.md) and [SECURITY.md](SECURITY.md).
 
 ## Licence
 

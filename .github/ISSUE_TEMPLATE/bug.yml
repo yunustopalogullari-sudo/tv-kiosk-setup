@@ -1,0 +1,32 @@
+name: Bug
+description: The script failed or reported something wrong
+title: "Bug: "
+body:
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and output
+      description: Remove addresses and serial numbers.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: And what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: adb
+    attributes:
+      label: Raw adb output
+      description: If the script did not understand something adb printed, paste it unchanged.
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: OS, Python, adb, device model, Android version
+    validations:
+      required: true
