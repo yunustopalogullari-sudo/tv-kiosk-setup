@@ -1,0 +1,22 @@
+{
+  "name": "tv-kiosk-setup",
+  "version": "0.1.0",
+  "description": "Keep the screen on and show one web page full time on an Android TV box or Android TV, over adb.",
+  "author": {
+    "name": "Yunus Emre Topaloğulları",
+    "url": "https://github.com/yunustopalogullari-sudo"
+  },
+  "homepage": "https://github.com/yunustopalogullari-sudo/tv-kiosk-setup",
+  "repository": "https://github.com/yunustopalogullari-sudo/tv-kiosk-setup",
+  "license": "MIT",
+  "keywords": [
+    "android-tv",
+    "tv-box",
+    "adb",
+    "kiosk",
+    "menu-board",
+    "keep-screen-on",
+    "screensaver",
+    "dashboard"
+  ]
+}
